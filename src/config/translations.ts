@@ -324,8 +324,8 @@ export const translations: Translations = {
   },
   wolvesAskTitle: { EN: "Ask about Wolves Village", PT: "Pergunte sobre o Wolves Village" },
   wolvesChatDescription: {
-    EN: "Ask about the project's status, what it is built with, or Hugo's work on it.",
-    PT: "Pergunte sobre o status do projeto, com o que ele é feito ou o trabalho do Hugo nele.",
+    EN: "Ask about the project's status, how a match works, how it can be played, or Hugo's work on it.",
+    PT: "Pergunte sobre o status do projeto, como funciona uma partida, de que formas dá para jogar ou o trabalho do Hugo nele.",
   },
   wolvesSafetyNote: {
     EN: "Answers use the approved project context and do not expose source code, Firebase configuration, or internal implementation details.",
@@ -333,6 +333,9 @@ export const translations: Translations = {
   },
   wolvesQuestionStatus: { EN: "Is Wolves Village finished?", PT: "O Wolves Village já está finalizado?" },
   wolvesQuestionPlay: { EN: "Can I play it yet?", PT: "Já posso jogar?" },
+  wolvesQuestionHow: { EN: "How does a match work?", PT: "Como funciona uma partida?" },
+  wolvesQuestionModes: { EN: "How many players, and how can it be played?", PT: "Quantos jogadores, e de que formas dá para jogar?" },
+  wolvesQuestionBuilt: { EN: "What did Hugo build in this project?", PT: "O que o Hugo construiu neste projeto?" },
   wolvesQuestionStack: { EN: "What is it built with?", PT: "Com o que ele é feito?" },
   bigBangAskTitle: {
     EN: "Ask about Big Bang Duel",

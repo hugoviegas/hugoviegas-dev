@@ -2,9 +2,11 @@
   "id": "wolves-village",
   "name": "Wolves Village",
   "status": "In progress. The game already works but is not finished and has not been released. No public demo and no public repository.",
-  "summary": "A werewolf game for mobile, TV and web.",
+  "summary": "A werewolf-style social deduction game for mobile, TV and web, made for families (ages 10+), with 40 characters and 4 to 30 players per match.",
   "hugoRole": [
-    "Hugo's most recent project."
+    "Owns the product decisions and wrote the rules and screen specifications.",
+    "Built the rules engine, the game server, the web app and the tests.",
+    "Character art was made with AI tools and curated by Hugo."
   ],
   "technologyOverview": [
     "TypeScript",
@@ -12,22 +14,27 @@
     "Vite",
     "Node.js",
     "Colyseus",
-    "Firebase"
+    "Firebase",
+    "Capacitor",
+    "Vitest",
+    "Playwright"
   ],
   "architecture": [
-    "Web client in Vite and React.",
-    "Game server in Node.js and Colyseus.",
-    "Pure rules engine in a separate package (packages/engine).",
-    "Firebase."
+    "pnpm TypeScript monorepo.",
+    "Web app in Vite and React, mobile first, with a TV mode.",
+    "Authoritative game server in Node.js and Colyseus that sends each player only their own view.",
+    "Pure deterministic rules engine with a seeded random generator in its own package.",
+    "Firebase for accounts and stored data."
   ],
   "currentProjectStatus": {
-    "EN": "In progress: functioning, with work still to do. Not finished or launched.",
-    "PT": "Em andamento: funcionando, com trabalho ainda por fazer. Não finalizado nem lançado."
+    "EN": "In progress: it runs a full match but is not finished or released. Still to do: sound and narration, store and purchase screens, app-store releases and the public launch.",
+    "PT": "Em andamento: roda uma partida completa, mas não está finalizado nem lançado. Falta: sons e narração, telas de loja e compra, publicação nas lojas de apps e o lançamento público."
   },
   "approvedClaims": [
-    "It is a werewolf game for mobile, TV and web.",
-    "It is in progress and not yet complete.",
-    "The stack is TypeScript, React, Vite, Node.js, Colyseus and Firebase."
+    "It is a werewolf-style game for mobile, TV and web, for families aged 10+.",
+    "It has 40 characters (22 Village, 8 Wolves, 10 Neutral) and 4 to 30 players per match.",
+    "It is in progress and not yet released; there is no public demo or repository.",
+    "The stack is TypeScript, React, Vite, Node.js, Colyseus, Firebase, Capacitor, Vitest and Playwright."
   ],
   "prohibitedClaims": [
     "Do not say the game is finished, launched, released or publicly playable.",
@@ -44,15 +51,49 @@
   "faq": [
     {
       "question": "Is Wolves Village finished?",
-      "answer": "No. It already works, but it is still in progress and has not been released."
+      "answer": "No. It already runs a full match, but it is still in progress and has not been released."
     },
     {
       "question": "Can I play it?",
       "answer": "Not yet. There is no public demo or public repository."
     },
     {
-      "question": "What is it built with?",
-      "answer": "TypeScript, React and Vite on the web, Node.js with Colyseus on the server, a pure rules engine in its own package, and Firebase."
+      "question": "How many players and characters?",
+      "answer": "4 to 30 players per match, 6 recommended, and 40 characters: 22 Village, 8 Wolves and 10 Neutral."
+    },
+    {
+      "question": "What did Hugo build?",
+      "answer": "The product and rules design, the rules engine, the game server, the web app and the tests. The art was made with AI tools and curated by Hugo."
     }
+  ],
+  "gameFlow": [
+    "Secret roles, then night, dawn, day discussion and vote.",
+    "Wolves choose a victim at night; other roles use their powers; the night screen looks the same for every role.",
+    "A tied vote eliminates nobody.",
+    "Village wins by eliminating all Wolves; Wolves win when they equal or outnumber the Village; Neutral roles win by their own goals.",
+    "If night time runs out, the game picks an action and never spends limited uses."
+  ],
+  "characters": "40 characters: 22 Village, 8 Wolves, 10 Neutral. 4 to 30 players per match, 6 recommended.",
+  "modes": [
+    "One shared device",
+    "Several devices in a room with a code",
+    "Online",
+    "TV screen showing only public information",
+    "Roles-only mode with a human narrator"
+  ],
+  "features": [
+    "Illustrated in-app rulebook",
+    "Avatar creator",
+    "Settings page",
+    "Installable app setup",
+    "English, Portuguese and Spanish interface text"
+  ],
+  "testing": "Vitest unit and component tests and Playwright end-to-end tests for the one-device, several-device and online modes.",
+  "challenges": [
+    "Hidden information",
+    "Resolution order that does not depend on who confirms first",
+    "Forty interacting roles",
+    "One engine for three ways to play",
+    "Offline play across several devices is an open design question"
   ]
 }
