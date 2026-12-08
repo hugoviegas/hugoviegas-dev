@@ -1,4 +1,6 @@
 import type { ReactNode } from "react";
+import { ExternalLink } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import Footer from "@/components/Footer";
 import {
@@ -40,7 +42,8 @@ const SectionBody = ({ section, children }: { section: DetailSection; children?:
   </>
 );
 
-// No demo or public repository exists yet, so the page has no external links.
+// Playable demo confirmed by Hugo. The repository is private, so it is never linked.
+const DEMO_URL = "https://wolves.hugoviegas.dev";
 const WolvesVillageProject = () => {
   const { t } = useLanguage();
   const lang = useContentLang();
@@ -77,9 +80,17 @@ const WolvesVillageProject = () => {
           image={card ? resolveContentImage(card.image) : undefined}
           imageAlt={card?.[lang].imageAlt ?? ""}
           actions={
-            <p className="inline-flex min-h-11 items-center rounded-lg border border-line-strong bg-card px-4 text-sm font-semibold text-foreground">
-              {t("wolvesStatusBadge")}
-            </p>
+            <>
+              <Button asChild variant="primary" size="lg">
+                <a href={card?.liveUrl || DEMO_URL} target="_blank" rel="noopener noreferrer">
+                  <ExternalLink aria-hidden="true" />
+                  {t("wolvesOpenDemo")}
+                </a>
+              </Button>
+              <p className="inline-flex min-h-11 items-center rounded-lg border border-line-strong bg-card px-4 text-sm font-semibold text-foreground">
+                {t("wolvesStatusBadge")}
+              </p>
+            </>
           }
         />
 
@@ -93,6 +104,7 @@ const WolvesVillageProject = () => {
 
         <PageSection id="status" title={status?.title ?? t("factStatus")}>
           <p className="max-w-[60ch] text-ink-2">{status?.body || t("wolvesStatusNote")}</p>
+          <p className="mt-2 max-w-[60ch] text-sm text-ink-3">{t("wolvesDemoNote")}</p>
           {status && status.items.length > 0 && (
             <div className="mt-4">
               <CompactList items={status.items} />

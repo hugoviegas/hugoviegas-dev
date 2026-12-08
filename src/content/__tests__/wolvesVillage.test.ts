@@ -13,13 +13,13 @@ describe("Wolves Village snapshot docs", () => {
     expect(projectDetailSchema.safeParse(detail).success).toBe(true);
   });
 
-  it("is marked in progress in both languages and links nowhere", () => {
-    expect(card?.liveUrl).toBe("");
+  it("links only the confirmed demo, never the private repository", () => {
+    expect(card?.liveUrl).toBe("https://wolves.hugoviegas.dev");
     expect(card?.githubUrl).toBe("");
     for (const lang of ["en", "ptBR"] as const) {
       const status = detail?.[lang].sections.find((s) => s.id === "status");
       expect(status?.items.length).toBeGreaterThan(0);
-      expect(JSON.stringify(detail?.[lang])).not.toMatch(/github\.com|https?:\/\//);
+      expect(JSON.stringify(detail?.[lang])).not.toMatch(/github\.com/);
     }
   });
 

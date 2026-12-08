@@ -308,7 +308,7 @@
       "published": true,
       "order": 20,
       "updatedAt": "2026-12-08T15:00:00.000Z",
-      "version": 2,
+      "version": 3,
       "image": "wolves-village",
       "imageWidth": 800,
       "imageHeight": 600,
@@ -320,17 +320,17 @@
         "Colyseus",
         "Firebase"
       ],
-      "liveUrl": "",
+      "liveUrl": "https://wolves.hugoviegas.dev",
       "githubUrl": "",
       "detailPath": "/projects/wolves-village",
       "en": {
         "title": "Wolves Village",
-        "description": "Werewolf game for mobile, TV and web with 40 characters and 3 play modes. In progress: playable, not released yet.",
+        "description": "Werewolf game for mobile, TV and web with 40 characters and 3 play modes. In progress: playable demo, not finished yet.",
         "imageAlt": "Three Wolves Village game screens: a secret role card, the night target picker and the day vote"
       },
       "ptBR": {
         "title": "Wolves Village",
-        "description": "Jogo de lobisomem para celular, TV e web com 40 personagens e 3 modos de jogo. Em andamento: jogável, ainda não lançado.",
+        "description": "Jogo de lobisomem para celular, TV e web com 40 personagens e 3 modos de jogo. Em andamento: demo jogável, ainda não finalizado.",
         "imageAlt": "Três telas do jogo Wolves Village: carta de papel secreto, escolha de alvo na noite e votação do dia"
       }
     }

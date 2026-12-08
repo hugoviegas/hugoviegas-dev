@@ -1,7 +1,7 @@
 {
   "id": "wolves-village",
   "name": "Wolves Village",
-  "status": "In progress. The game already works but is not finished and has not been released. No public demo and no public repository.",
+  "status": "In progress. It runs a full match, is not finished and has not been released. A playable demo is at https://wolves.hugoviegas.dev. No public repository.",
   "summary": "A werewolf-style social deduction game for mobile, TV and web, made for families (ages 10+), with 40 characters and 4 to 30 players per match.",
   "hugoRole": [
     "Owns the product decisions and wrote the rules and screen specifications.",
@@ -27,20 +27,20 @@
     "Firebase for accounts and stored data."
   ],
   "currentProjectStatus": {
-    "EN": "In progress: it runs a full match but is not finished or released. Still to do: sound and narration, store and purchase screens, app-store releases and the public launch.",
-    "PT": "Em andamento: roda uma partida completa, mas não está finalizado nem lançado. Falta: sons e narração, telas de loja e compra, publicação nas lojas de apps e o lançamento público."
+    "EN": "In progress: it runs a full match and has a playable demo at https://wolves.hugoviegas.dev, but it is not finished or released. Still to do: sound and narration, store and purchase screens, app-store releases and the public launch.",
+    "PT": "Em andamento: roda uma partida completa e tem uma demo jogável em https://wolves.hugoviegas.dev, mas não está finalizado nem lançado. Falta: sons e narração, telas de loja e compra, publicação nas lojas de apps e o lançamento público."
   },
   "approvedClaims": [
     "It is a werewolf-style game for mobile, TV and web, for families aged 10+.",
     "It has 40 characters (22 Village, 8 Wolves, 10 Neutral) and 4 to 30 players per match.",
-    "It is in progress and not yet released; there is no public demo or repository.",
+    "It is in progress and not yet released; a playable demo is at https://wolves.hugoviegas.dev, and there is no public repository.",
     "The stack is TypeScript, React, Vite, Node.js, Colyseus, Firebase, Capacitor, Vitest and Playwright."
   ],
   "prohibitedClaims": [
-    "Do not say the game is finished, launched, released or publicly playable.",
     "Do not invent features, game rules, player counts, metrics, dates or release plans.",
-    "Do not share a repository link or demo link; none is public.",
-    "Do not claim it is on app stores or TV platforms."
+    "Do not claim it is on app stores or TV platforms.",
+    "Do not say the game is finished, launched or released: the demo is a work in progress.",
+    "Do not share a repository link; the repository is private. The only link to share is https://wolves.hugoviegas.dev."
   ],
   "forbiddenDetails": [
     "Source code",
@@ -55,7 +55,7 @@
     },
     {
       "question": "Can I play it?",
-      "answer": "Not yet. There is no public demo or public repository."
+      "answer": "Yes, there is a playable demo at https://wolves.hugoviegas.dev. It is still in progress and not the finished game. There is no public repository."
     },
     {
       "question": "How many players and characters?",

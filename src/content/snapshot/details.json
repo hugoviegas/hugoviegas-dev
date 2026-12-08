@@ -221,7 +221,7 @@
       "published": true,
       "order": 20,
       "updatedAt": "2026-12-08T15:00:00.000Z",
-      "version": 2,
+      "version": 3,
       "stack": [
         "TypeScript",
         "React",
@@ -235,7 +235,7 @@
       ],
       "en": {
         "title": "Wolves Village",
-        "summary": "A werewolf game for mobile, TV and web, made for families. It already works from first night to final vote, but it is still in progress and not yet released.",
+        "summary": "A werewolf game for mobile, TV and web, made for families. It already works from first night to final vote and has a playable demo, but it is still in progress and not yet released.",
         "sections": [
           {
             "id": "status",
@@ -243,7 +243,7 @@
             "body": "Wolves Village is Hugo's most recent project and is still in progress. The game already runs a full match, but work remains and it has not been released.",
             "items": [
               "In progress: not a finished or launched product.",
-              "No public demo and no public repository yet.",
+              "A playable demo is available, and it is still being built: expect unfinished parts.",
               "Still to do: sound and narration, store and purchase screens, app-store releases and the public launch."
             ]
           },
@@ -341,7 +341,7 @@
           },
           {
             "question": "Can I play it?",
-            "answer": "Not yet. There is no public demo or public repository."
+            "answer": "Yes, there is a playable demo at wolves.hugoviegas.dev. It is still in progress and not the finished game. There is no public repository."
           },
           {
             "question": "What kind of game is it?",
@@ -370,7 +370,7 @@
       },
       "ptBR": {
         "title": "Wolves Village",
-        "summary": "Um jogo de lobisomem para celular, TV e web, feito para famílias. Ele já funciona da primeira noite até a votação final, mas ainda está em andamento e não foi lançado.",
+        "summary": "Um jogo de lobisomem para celular, TV e web, feito para famílias. Ele já funciona da primeira noite até a votação final e tem uma demo jogável, mas ainda está em andamento e não foi lançado.",
         "sections": [
           {
             "id": "status",
@@ -378,7 +378,7 @@
             "body": "O Wolves Village é o projeto mais recente do Hugo e ainda está em andamento. O jogo já roda uma partida completa, mas ainda há trabalho a fazer e ele não foi lançado.",
             "items": [
               "Em andamento: não é um produto finalizado nem lançado.",
-              "Ainda não há demo pública nem repositório público.",
+              "Há uma demo jogável, e o jogo ainda está sendo construído: espere partes inacabadas.",
               "Falta: sons e narração, telas de loja e compra, publicação nas lojas de apps e o lançamento público."
             ]
           },
@@ -476,7 +476,7 @@
           },
           {
             "question": "Já posso jogar?",
-            "answer": "Ainda não. Não há demo pública nem repositório público."
+            "answer": "Sim, há uma demo jogável em wolves.hugoviegas.dev. Ela ainda está em andamento e não é o jogo finalizado. Não há repositório público."
           },
           {
             "question": "Que tipo de jogo é?",
