@@ -9,6 +9,7 @@ const RULES: [ChatSource, RegExp][] = [
   ["contact", /(hugoviegas3\.1@gmail\.com|linkedin|contact form|contato|contact)/i],
   ["darcy", /\bd['’]?arcy\b/i],
   ["big-bang-duel", /\bbig bang duel\b/i],
+  ["wolves-village", /\bwolves village\b/i],
 ];
 
 export function inferSources(question: string, answer: string, projectId?: ChatProjectId): ChatSource[] {

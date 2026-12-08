@@ -302,6 +302,37 @@
         "description": "Site de restaurante e painel administrativo (demo)",
         "imageAlt": "D'Arcy McGee's Irish Pub"
       }
+    },
+    {
+      "id": "wolves-village",
+      "published": true,
+      "order": 20,
+      "updatedAt": "2026-12-08T15:00:00.000Z",
+      "version": 4,
+      "image": "wolves-village",
+      "imageWidth": 800,
+      "imageHeight": 600,
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Node.js",
+        "Colyseus",
+        "Firebase"
+      ],
+      "liveUrl": "https://wolves.hugoviegas.dev",
+      "githubUrl": "",
+      "detailPath": "/projects/wolves-village",
+      "en": {
+        "title": "Wolves Village",
+        "description": "Werewolf game for mobile, TV and web with 40 characters and 3 play modes. In progress: playable demo, not finished yet.",
+        "imageAlt": "Wolves Village logo"
+      },
+      "ptBR": {
+        "title": "Wolves Village",
+        "description": "Jogo de lobisomem para celular, TV e web com 40 personagens e 3 modos de jogo. Em andamento: demo jogável, ainda não finalizado.",
+        "imageAlt": "Logo do Wolves Village"
+      }
     }
   ],
   "skills": [

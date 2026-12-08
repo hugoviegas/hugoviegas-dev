@@ -159,8 +159,8 @@ const adminStrings = {
     PT: "Markdown: # títulos, - listas, **negrito**, *itálico*, > citações.",
   },
   "hint.projectDetails": {
-    EN: "Only darcy-mcgees and big-bang-duel have pages on the site. Other ids are stored but not shown.",
-    PT: "Só darcy-mcgees e big-bang-duel têm páginas no site. Outros ids ficam salvos, mas não aparecem.",
+    EN: "Only darcy-mcgees, big-bang-duel and wolves-village have pages on the site. Other ids are stored but not shown.",
+    PT: "Só darcy-mcgees, big-bang-duel e wolves-village têm páginas no site. Outros ids ficam salvos, mas não aparecem.",
   },
   noneOption: { EN: "None", PT: "Nenhum" },
   "group.programming": { EN: "Programming", PT: "Programação" },

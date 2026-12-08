@@ -3,10 +3,12 @@
 // firestore.rules to come from the Blob store).
 import darcyMcgees from "@/assets/project-darcy-mcgees.webp";
 import bigBangDuel from "@/assets/project-big-bang-duel.webp";
+import wolvesVillage from "@/assets/project-wolves-village.webp";
 
 export const contentImages: Record<string, string> = {
   "darcy-mcgees": darcyMcgees,
   "big-bang-duel": bigBangDuel,
+  "wolves-village": wolvesVillage,
 };
 
 // Image URL for a doc's image field: an uploaded URL, or a bundled key.

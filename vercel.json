@@ -45,6 +45,7 @@
     { "source": "/projects/darcy-mcgees", "destination": "/projects/darcy-mcgees.html" },
     { "source": "/projects/big-bang-duel", "destination": "/projects/big-bang-duel.html" },
     { "source": "/projects/big-bang-duel/story", "destination": "/projects/big-bang-duel/story.html" },
+    { "source": "/projects/wolves-village", "destination": "/projects/wolves-village.html" },
     { "source": "/formula-d", "destination": "/index.html" },
     { "source": "/lightsaber", "destination": "/index.html" },
     { "source": "/micro-falcon", "destination": "/index.html" },

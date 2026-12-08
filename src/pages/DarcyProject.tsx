@@ -24,7 +24,7 @@ const DarcyProject = () => {
   const text = detail?.[lang];
   const { projects } = useCoreContent();
   const card = projects.find((p) => p.id === "darcy-mcgees");
-  const next = projects.find((p) => p.id === "big-bang-duel");
+  const next = projects.find((p) => p.id === "wolves-village");
   const image = card ? resolveContentImage(card.image) : undefined;
   const stack = detail?.stack ?? [];
 

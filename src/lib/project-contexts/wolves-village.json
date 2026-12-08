@@ -1,0 +1,99 @@
+{
+  "id": "wolves-village",
+  "name": "Wolves Village",
+  "status": "In progress. It runs a full match, is not finished and has not been released. A playable demo is at https://wolves.hugoviegas.dev. No public repository.",
+  "summary": "A werewolf-style social deduction game for mobile, TV and web, made for families (ages 10+), with 40 characters and 4 to 30 players per match.",
+  "hugoRole": [
+    "Owns the product decisions and wrote the rules and screen specifications.",
+    "Built the rules engine, the game server, the web app and the tests.",
+    "Character art was made with AI tools and curated by Hugo."
+  ],
+  "technologyOverview": [
+    "TypeScript",
+    "React",
+    "Vite",
+    "Node.js",
+    "Colyseus",
+    "Firebase",
+    "Capacitor",
+    "Vitest",
+    "Playwright"
+  ],
+  "architecture": [
+    "pnpm TypeScript monorepo.",
+    "Web app in Vite and React, mobile first, with a TV mode.",
+    "Authoritative game server in Node.js and Colyseus that sends each player only their own view.",
+    "Pure deterministic rules engine with a seeded random generator in its own package.",
+    "Firebase for accounts and stored data."
+  ],
+  "currentProjectStatus": {
+    "EN": "In progress: it runs a full match and has a playable demo at https://wolves.hugoviegas.dev, but it is not finished or released. Still to do: sound and narration, store and purchase screens, app-store releases and the public launch.",
+    "PT": "Em andamento: roda uma partida completa e tem uma demo jogável em https://wolves.hugoviegas.dev, mas não está finalizado nem lançado. Falta: sons e narração, telas de loja e compra, publicação nas lojas de apps e o lançamento público."
+  },
+  "approvedClaims": [
+    "It is a werewolf-style game for mobile, TV and web, for families aged 10+.",
+    "It has 40 characters (22 Village, 8 Wolves, 10 Neutral) and 4 to 30 players per match.",
+    "It is in progress and not yet released; a playable demo is at https://wolves.hugoviegas.dev, and there is no public repository.",
+    "The stack is TypeScript, React, Vite, Node.js, Colyseus, Firebase, Capacitor, Vitest and Playwright."
+  ],
+  "prohibitedClaims": [
+    "Do not invent features, game rules, player counts, metrics, dates or release plans.",
+    "Do not claim it is on app stores or TV platforms.",
+    "Do not say the game is finished, launched or released: the demo is a work in progress.",
+    "Do not share a repository link; the repository is private. The only link to share is https://wolves.hugoviegas.dev."
+  ],
+  "forbiddenDetails": [
+    "Source code",
+    "Repository details",
+    "Firebase configuration",
+    "Credentials"
+  ],
+  "faq": [
+    {
+      "question": "Is Wolves Village finished?",
+      "answer": "No. It already runs a full match, but it is still in progress and has not been released."
+    },
+    {
+      "question": "Can I play it?",
+      "answer": "Yes, there is a playable demo at https://wolves.hugoviegas.dev. It is still in progress and not the finished game. There is no public repository."
+    },
+    {
+      "question": "How many players and characters?",
+      "answer": "4 to 30 players per match, 6 recommended, and 40 characters: 22 Village, 8 Wolves and 10 Neutral."
+    },
+    {
+      "question": "What did Hugo build?",
+      "answer": "The product and rules design, the rules engine, the game server, the web app and the tests. The art was made with AI tools and curated by Hugo."
+    }
+  ],
+  "gameFlow": [
+    "Secret roles, then night, dawn, day discussion and vote.",
+    "Wolves choose a victim at night; other roles use their powers; the night screen looks the same for every role.",
+    "A tied vote eliminates nobody.",
+    "Village wins by eliminating all Wolves; Wolves win when they equal or outnumber the Village; Neutral roles win by their own goals.",
+    "If night time runs out, the game picks an action and never spends limited uses."
+  ],
+  "characters": "40 characters: 22 Village, 8 Wolves, 10 Neutral. 4 to 30 players per match, 6 recommended.",
+  "modes": [
+    "One shared device",
+    "Several devices in a room with a code",
+    "Online",
+    "TV screen showing only public information",
+    "Roles-only mode with a human narrator"
+  ],
+  "features": [
+    "Illustrated in-app rulebook",
+    "Avatar creator",
+    "Settings page",
+    "Installable app setup",
+    "English, Portuguese and Spanish interface text"
+  ],
+  "testing": "Vitest unit and component tests and Playwright end-to-end tests for the one-device, several-device and online modes.",
+  "challenges": [
+    "Hidden information",
+    "Resolution order that does not depend on who confirms first",
+    "Forty interacting roles",
+    "One engine for three ways to play",
+    "Offline play across several devices is an open design question"
+  ]
+}

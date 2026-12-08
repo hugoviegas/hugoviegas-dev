@@ -23,6 +23,7 @@ import { scheduleContentRefresh } from "@/content/store";
 const FormulaD = lazy(() => import("./pages/FormulaD"));
 const DarcyProject = lazy(() => import("./pages/DarcyProject"));
 const BigBangDuelProject = lazy(() => import("./pages/BigBangDuelProject"));
+const WolvesVillageProject = lazy(() => import("./pages/WolvesVillageProject"));
 const BigBangDuelStoryPage = lazy(
   () => import("./pages/BigBangDuelStoryPage"),
 );
@@ -86,6 +87,7 @@ const App = () => {
                 <Route path="/projects/darcy-mcgees" element={<DarcyProject />} />
                 <Route path="/projects/big-bang-duel" element={<BigBangDuelProject />} />
                 <Route path="/projects/big-bang-duel/story" element={<BigBangDuelStoryPage />} />
+                <Route path="/projects/wolves-village" element={<WolvesVillageProject />} />
                 <Route
                   path={`${ADMIN_PATH}/*`}
                   element={

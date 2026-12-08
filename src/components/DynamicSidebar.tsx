@@ -66,6 +66,7 @@ const DynamicSidebar = () => {
     () => [
       { label: t("projectsMenuBigBangDuel"), kind: t("nav.projectTypeBigBang"), href: "/projects/big-bang-duel", image: bigBangImage },
       { label: t("projectsMenuDarcy"), kind: t("nav.projectTypeDarcy"), href: "/projects/darcy-mcgees", image: darcyImage },
+      { label: t("projectsMenuWolvesVillage"), kind: t("nav.projectTypeWolves"), href: "/projects/wolves-village" },
     ],
     [t],
   );

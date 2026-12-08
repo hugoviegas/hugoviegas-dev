@@ -6,6 +6,7 @@ import core from "../../content/snapshot/core.json" with { type: "json" };
 import details from "../../content/snapshot/details.json" with { type: "json" };
 import darcyContext from "../../lib/project-contexts/darcy.json" with { type: "json" };
 import bigBangContext from "../../lib/project-contexts/big-bang-duel.json" with { type: "json" };
+import wolvesContext from "../../lib/project-contexts/wolves-village.json" with { type: "json" };
 import type { CoreSnapshot, DetailsSnapshot } from "../../content/types.js";
 import type { ChatProjectId, ResponseLanguage } from "../../lib/chatLanguage.js";
 
@@ -83,6 +84,7 @@ ${CONTACT}`;
 const PROJECT_CONTEXT: Record<ChatProjectId, { detailId: string; context: Record<string, unknown> }> = {
   darcy: { detailId: "darcy-mcgees", context: darcyContext as Record<string, unknown> },
   "big-bang-duel": { detailId: "big-bang-duel", context: bigBangContext as Record<string, unknown> },
+  "wolves-village": { detailId: "wolves-village", context: wolvesContext as Record<string, unknown> },
 };
 
 // Fields that only steer the old UI; everything else is approved project context.
@@ -100,12 +102,14 @@ Approved context (JSON): ${JSON.stringify(approved)}`;
 
 const DARCY_TERMS = /\bd['’]?arcy\b|\birish pub\b|\brestaurant website\b/i;
 const BIG_BANG_TERMS = /\bbig bang duel\b|\bduel\b/i;
+const WOLVES_TERMS = /\bwolves village\b|\bwerewolf\b|\blobisomem\b/i;
 
 /** Project the visitor is asking about: the embed's project, or one named in the question. */
 export const focusProject = (projectId: ChatProjectId | undefined, message: string): ChatProjectId | undefined => {
   if (projectId) return projectId;
   if (DARCY_TERMS.test(message)) return "darcy";
   if (BIG_BANG_TERMS.test(message)) return "big-bang-duel";
+  if (WOLVES_TERMS.test(message)) return "wolves-village";
   return undefined;
 };
 
