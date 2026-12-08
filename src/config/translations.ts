@@ -320,6 +320,7 @@ export const translations: Translations = {
     EN: "The demo opens in a new tab. It is still in progress, so expect unfinished parts.",
     PT: "A demo abre em uma nova aba. Ela ainda está em andamento, então espere partes inacabadas.",
   },
+  wolvesLogoAlt: { EN: "Wolves Village logo", PT: "Logo do Wolves Village" },
   wolvesStatusBadge: { EN: "In progress", PT: "Em andamento" },
   wolvesStatusValue: { EN: "In progress, playable demo", PT: "Em andamento, demo jogável" },
   wolvesPlatformsValue: { EN: "Mobile, TV and web", PT: "Celular, TV e web" },

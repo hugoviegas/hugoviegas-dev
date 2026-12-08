@@ -17,6 +17,7 @@ import { resolveContentImage } from "@/content/images";
 import { useContentLang, useCoreContent } from "@/content/store";
 import { useProjectDetail } from "@/content/useProjectDetail";
 import type { DetailSection } from "@/content/types";
+import logo from "@/assets/project-wolves-village.webp";
 import roleReveal from "@/assets/wolves-village/role-reveal.webp";
 import players from "@/assets/wolves-village/players.webp";
 import night from "@/assets/wolves-village/night.webp";
@@ -77,8 +78,9 @@ const WolvesVillageProject = () => {
           kind={t("nav.projectTypeWolves")}
           title={text?.title ?? t("projectsMenuWolvesVillage")}
           summary={text?.summary}
-          image={card ? resolveContentImage(card.image) : undefined}
-          imageAlt={card?.[lang].imageAlt ?? ""}
+          // The bundled logo is the fallback if the project doc is not published yet.
+          image={(card ? resolveContentImage(card.image) : undefined) ?? logo}
+          imageAlt={card?.[lang].imageAlt ?? t("wolvesLogoAlt")}
           actions={
             <>
               <Button asChild variant="primary" size="lg">
