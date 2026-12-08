@@ -14,6 +14,7 @@ describe("global application header", () => {
     "/projects/darcy-mcgees",
     "/projects/big-bang-duel",
     "/projects/big-bang-duel/story",
+    "/projects/wolves-village",
   ];
 
   it.each(routes)("renders the shared Navbar and TopControls once on %s", (route) => {

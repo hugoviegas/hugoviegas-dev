@@ -38,11 +38,13 @@ const SOURCE_LINKS: Record<ChatSource, { href: string; key: string }> = {
   contact: { href: "/#contact", key: "contactHeading" },
   darcy: { href: "/projects/darcy-mcgees", key: "projectsMenuDarcy" },
   "big-bang-duel": { href: "/projects/big-bang-duel", key: "projectsMenuBigBangDuel" },
+  "wolves-village": { href: "/projects/wolves-village", key: "projectsMenuWolvesVillage" },
 };
 
 const PROJECT_NAME_KEY: Record<ChatProjectId, string> = {
   darcy: "projectsMenuDarcy",
   "big-bang-duel": "projectsMenuBigBangDuel",
+  "wolves-village": "projectsMenuWolvesVillage",
 };
 
 const Suggestion = ({ text, onAsk, disabled }: { text: string; onAsk: (text: string) => void; disabled: boolean }) => (

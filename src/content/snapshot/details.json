@@ -215,6 +215,81 @@
         "storyIntro": "Um conceito de jogo pensado para começar rapidamente em navegador e evoluir para uma experiência de duelo estratégico completa.",
         "story": "# Big Bang Duel\n\n## A ideia\n\nO Big Bang Duel começou como uma ideia simples, rápida e pensada para navegador: um jogo de duelo estratégico com cartas que podia ser experimentado em segundos, mas que ainda assim parecia rico o suficiente para recompensar jogadas repetidas.\n\nO objetivo inicial era fazer a primeira sessão parecer imediata. O jogador podia entrar como convidado, ver o loop principal do jogo rapidamente e decidir se queria continuar explorando a experiência ou avançar depois para um caminho com conta pessoal.\n\n## Por que os convidados importam\n\nO projeto foi desenhado com foco em uma experiência de baixa fricção. O acesso como convidado remove a necessidade de criar uma conta completa antes de o jogador entender o valor do jogo. Isso mantém o primeiro clique divertido e focado na ação, enquanto o fluxo de login com Google ajuda jogadores recorrentes sem tornar a experiência pesada.\n\n## As regras e a progressão\n\nO design gira em torno de um loop de duelo curto: escolher uma classe, construir uma estratégia ao redor das ferramentas escolhidas e gerenciar o ritmo contra um oponente. Cada partida pretende ensinar rapidamente o ritmo do jogo, enquanto a progressão recompensa decisões melhores e combinações mais fortes ao longo do tempo.\n\nO projeto também introduziu uma hierarquia clara de classes, escolhas táticas e objetivos de progressão. O desafio não era apenas tornar o jogo divertido isoladamente, mas também deixar os sistemas legíveis em uma tela de celular sem sobrecarregar o jogador.\n\n## O desafio técnico\n\nA dificuldade principal foi equilibrar acessibilidade com profundidade. Um jogo tático e rápido precisa parecer responsivo, legível e fácil de entender em mobile, ao mesmo tempo em que oferece espaço para decisões significativas e uma sensação de progresso.\n\nIsso exigiu manter a interface clara, reduzir atritos e garantir que o fluxo de convidado e o caminho com conta se sentissem coerentes em vez de montados de maneira improvisada.\n\n## O papel do Hugo\n\nO Hugo ajudou a definir a direção do produto em torno do conceito do jogo, do fluxo de interface, da introdução do jogador e do polimento final voltado para entrega, para que a experiência parecesse completa. O trabalho se concentrou em decisões práticas de produto tanto quanto nos próprios sistemas do jogo: como o jogador entra, aprende e retorna ao jogo.\n\n## O resultado\n\nO Big Bang Duel busca ser acessível, rápido de entender e memorável no primeiro contato. Ele reúne uma fantasia estratégica clara, um modelo de onboarding focado em convidado e um caminho de progressão que pode continuar crescendo conforme mais recursos forem adicionados.\n"
       }
+    },
+    {
+      "id": "wolves-village",
+      "published": true,
+      "order": 20,
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "version": 1,
+      "stack": [
+        "TypeScript",
+        "React",
+        "Vite",
+        "Node.js",
+        "Colyseus",
+        "Firebase"
+      ],
+      "en": {
+        "title": "Wolves Village",
+        "summary": "A werewolf game for mobile, TV and web. It already works, but it is still in progress and not yet released.",
+        "sections": [
+          {
+            "id": "status",
+            "title": "Project status",
+            "body": "Wolves Village is Hugo's most recent project and is still in progress. The game already works, but there is work left to do and it has not been released.",
+            "items": [
+              "In progress: not a finished or launched product.",
+              "No public demo or public repository yet."
+            ]
+          },
+          {
+            "id": "built",
+            "title": "What it is made of",
+            "body": "",
+            "items": [
+              "Web client built with Vite and React.",
+              "Game server built with Node.js and Colyseus.",
+              "Pure rules engine in its own package, separate from the client and server.",
+              "Firebase."
+            ]
+          }
+        ],
+        "faq": [],
+        "storyTitle": "",
+        "storyIntro": "",
+        "story": ""
+      },
+      "ptBR": {
+        "title": "Wolves Village",
+        "summary": "Um jogo de lobisomem para celular, TV e web. Ele já funciona, mas ainda está em andamento e não foi lançado.",
+        "sections": [
+          {
+            "id": "status",
+            "title": "Status do projeto",
+            "body": "O Wolves Village é o projeto mais recente do Hugo e ainda está em andamento. O jogo já funciona, mas ainda há trabalho a fazer e ele não foi lançado.",
+            "items": [
+              "Em andamento: não é um produto finalizado nem lançado.",
+              "Ainda não há demo pública nem repositório público."
+            ]
+          },
+          {
+            "id": "built",
+            "title": "Do que é feito",
+            "body": "",
+            "items": [
+              "Cliente web feito com Vite e React.",
+              "Servidor do jogo feito com Node.js e Colyseus.",
+              "Motor de regras puro, em um pacote separado do cliente e do servidor.",
+              "Firebase."
+            ]
+          }
+        ],
+        "faq": [],
+        "storyTitle": "",
+        "storyIntro": "",
+        "story": ""
+      }
     }
   ]
 }

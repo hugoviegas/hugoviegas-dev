@@ -48,6 +48,14 @@ export const routeSeo: Record<string, RouteSeoConfig> = {
       { nameKey: "bigBangStoryTitle", path: "/projects/big-bang-duel/story" },
     ],
   },
+  "/projects/wolves-village": {
+    titleKey: "seo.wolves.title",
+    descriptionKey: "seo.wolves.description",
+    breadcrumbs: [
+      HOME_CRUMB,
+      { nameKey: "wolvesTitle", path: "/projects/wolves-village" },
+    ],
+  },
   "/formula-d": {
     titleKey: "seo.formulaD.title",
     descriptionKey: "seo.archived.description",

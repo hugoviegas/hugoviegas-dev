@@ -29,9 +29,9 @@ export const CHAT_LIMITS = {
   historyItemMax: 1500,
 } as const;
 
-export const CHAT_PROJECT_IDS = ["darcy", "big-bang-duel"] as const;
+export const CHAT_PROJECT_IDS = ["darcy", "big-bang-duel", "wolves-village"] as const;
 export type ChatProjectId = (typeof CHAT_PROJECT_IDS)[number];
 
 // Where an answer's facts live on the site. The UI turns these into links.
-export const CHAT_SOURCES = ["projects", "experience", "skills", "education", "about", "contact", "darcy", "big-bang-duel"] as const;
+export const CHAT_SOURCES = ["projects", "experience", "skills", "education", "about", "contact", "darcy", "big-bang-duel", "wolves-village"] as const;
 export type ChatSource = (typeof CHAT_SOURCES)[number];

@@ -16,6 +16,7 @@ export const translations: Translations = {
   projectsMenuTitle: { EN: "Projects", PT: "Projetos" },
   projectsMenuBigBangDuel: { EN: "Big Bang Duel", PT: "Big Bang Duel" },
   projectsMenuDarcy: { EN: "D'Arcy McGee's", PT: "D'Arcy McGee's" },
+  projectsMenuWolvesVillage: { EN: "Wolves Village", PT: "Wolves Village" },
   experience: { EN: "Experience", PT: "Experiência" },
   contact: { EN: "Contact", PT: "Contato" },
 
@@ -167,6 +168,7 @@ export const translations: Translations = {
   projectFacts: { EN: "Key facts", PT: "Fatos principais" },
   factType: { EN: "Type", PT: "Tipo" },
   factStack: { EN: "Stack", PT: "Tecnologias" },
+  factStatus: { EN: "Status", PT: "Status" },
   factDemo: { EN: "Demo", PT: "Demo" },
   factDemoValue: { EN: "Runs in the browser", PT: "Roda no navegador" },
   projectNext: { EN: "Next project", PT: "Próximo projeto" },
@@ -312,6 +314,26 @@ export const translations: Translations = {
     EN: "The live preview is unavailable right now. You can still open the full game directly below.",
     PT: "A prévia ao vivo não está disponível no momento. Pode abrir o jogo completo diretamente abaixo.",
   },
+  wolvesTitle: { EN: "Wolves Village", PT: "Wolves Village" },
+  wolvesStatusBadge: { EN: "In progress", PT: "Em andamento" },
+  wolvesStatusValue: { EN: "In progress, not yet released", PT: "Em andamento, ainda não lançado" },
+  wolvesPlatformsValue: { EN: "Mobile, TV and web", PT: "Celular, TV e web" },
+  wolvesStatusNote: {
+    EN: "This project is still in progress. It already works, but it is not finished and not released.",
+    PT: "Este projeto ainda está em andamento. Ele já funciona, mas não está finalizado nem lançado.",
+  },
+  wolvesAskTitle: { EN: "Ask about Wolves Village", PT: "Pergunte sobre o Wolves Village" },
+  wolvesChatDescription: {
+    EN: "Ask about the project's status, what it is built with, or Hugo's work on it.",
+    PT: "Pergunte sobre o status do projeto, com o que ele é feito ou o trabalho do Hugo nele.",
+  },
+  wolvesSafetyNote: {
+    EN: "Answers use the approved project context and do not expose source code, Firebase configuration, or internal implementation details.",
+    PT: "As respostas usam o contexto aprovado do projeto e não expõem código-fonte, configuração do Firebase nem detalhes internos de implementação.",
+  },
+  wolvesQuestionStatus: { EN: "Is Wolves Village finished?", PT: "O Wolves Village já está finalizado?" },
+  wolvesQuestionPlay: { EN: "Can I play it yet?", PT: "Já posso jogar?" },
+  wolvesQuestionStack: { EN: "What is it built with?", PT: "Com o que ele é feito?" },
   bigBangAskTitle: {
     EN: "Ask about Big Bang Duel",
     PT: "Pergunte sobre o Big Bang Duel",
@@ -644,6 +666,7 @@ export const translations: Translations = {
   "nav.currentSection": { EN: "Current section", PT: "Seção atual" },
   "nav.openSections": { EN: "Open section menu", PT: "Abrir menu de seções" },
   "nav.projectTypeBigBang": { EN: "Browser strategy game", PT: "Jogo de estratégia no navegador" },
+  "nav.projectTypeWolves": { EN: "Werewolf game · in progress", PT: "Jogo de lobisomem · em andamento" },
   "nav.projectTypeDarcy": { EN: "Client website · Irish pub", PT: "Site de cliente · pub irlandês" },
 
   // -------------------------------------------------------- Top controls
@@ -710,6 +733,14 @@ export const translations: Translations = {
   "seo.bigBang.description": {
     EN: "Big Bang Duel is a fast browser strategy duel game by Hugo Viegas. Play immediately as a guest, or continue with Google sign-in as a returning player.",
     PT: "Big Bang Duel é um jogo de duelo estratégico e rápido no navegador, criado por Hugo Viegas. Jogue na hora como visitante ou continue com login do Google.",
+  },
+  "seo.wolves.title": {
+    EN: "Wolves Village Werewolf Game (In Progress) | Hugo Viegas",
+    PT: "Jogo de Lobisomem Wolves Village (Em Andamento) | Hugo Viegas",
+  },
+  "seo.wolves.description": {
+    EN: "Wolves Village is a werewolf game for mobile, TV and web by Hugo Viegas, built with React, Node.js, Colyseus and Firebase. In progress: it works, but it is not finished or released yet.",
+    PT: "Wolves Village é um jogo de lobisomem para celular, TV e web, criado por Hugo Viegas com React, Node.js, Colyseus e Firebase. Em andamento: já funciona, mas ainda não está finalizado nem lançado.",
   },
   "seo.bigBangStory.title": {
     EN: "The Story Behind Big Bang Duel | Hugo Viegas",

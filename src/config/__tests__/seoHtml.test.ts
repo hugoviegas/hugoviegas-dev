@@ -25,6 +25,7 @@ describe("per-route static head", () => {
       "/projects/darcy-mcgees",
       "/projects/big-bang-duel",
       "/projects/big-bang-duel/story",
+      "/projects/wolves-village",
     ]);
   });
 

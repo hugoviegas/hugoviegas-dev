@@ -1,0 +1,58 @@
+{
+  "id": "wolves-village",
+  "name": "Wolves Village",
+  "status": "In progress. The game already works but is not finished and has not been released. No public demo and no public repository.",
+  "summary": "A werewolf game for mobile, TV and web.",
+  "hugoRole": [
+    "Hugo's most recent project."
+  ],
+  "technologyOverview": [
+    "TypeScript",
+    "React",
+    "Vite",
+    "Node.js",
+    "Colyseus",
+    "Firebase"
+  ],
+  "architecture": [
+    "Web client in Vite and React.",
+    "Game server in Node.js and Colyseus.",
+    "Pure rules engine in a separate package (packages/engine).",
+    "Firebase."
+  ],
+  "currentProjectStatus": {
+    "EN": "In progress: functioning, with work still to do. Not finished or launched.",
+    "PT": "Em andamento: funcionando, com trabalho ainda por fazer. Não finalizado nem lançado."
+  },
+  "approvedClaims": [
+    "It is a werewolf game for mobile, TV and web.",
+    "It is in progress and not yet complete.",
+    "The stack is TypeScript, React, Vite, Node.js, Colyseus and Firebase."
+  ],
+  "prohibitedClaims": [
+    "Do not say the game is finished, launched, released or publicly playable.",
+    "Do not invent features, game rules, player counts, metrics, dates or release plans.",
+    "Do not share a repository link or demo link; none is public.",
+    "Do not claim it is on app stores or TV platforms."
+  ],
+  "forbiddenDetails": [
+    "Source code",
+    "Repository details",
+    "Firebase configuration",
+    "Credentials"
+  ],
+  "faq": [
+    {
+      "question": "Is Wolves Village finished?",
+      "answer": "No. It already works, but it is still in progress and has not been released."
+    },
+    {
+      "question": "Can I play it?",
+      "answer": "Not yet. There is no public demo or public repository."
+    },
+    {
+      "question": "What is it built with?",
+      "answer": "TypeScript, React and Vite on the web, Node.js with Colyseus on the server, a pure rules engine in its own package, and Firebase."
+    }
+  ]
+}
